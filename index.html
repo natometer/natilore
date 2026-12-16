@@ -86,70 +86,6 @@ main{width:100%;overflow:visible}
 .dialog-unlock{background:#087da0;color:white;min-height:44px;border-color:#087da0}
 .dialog-close{min-height:44px;background:transparent;color:#367f88;border:0;text-decoration:underline}
 #dialog-feedback{color:#a33d3d;margin:8px 0}
-
-/* Mobile layout: all text flows naturally; no fixed-height text boxes. */
-html{max-width:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{min-width:0}
-main,section,article,.dialog-inner,.clues,.help-panel{min-width:0;max-width:100%}
-main{max-width:850px}
-h1,h2,h3,p,button,label,summary,a{overflow-wrap:anywhere}
-h1{font-size:clamp(23px,6.6vw,32px);line-height:1.2}
-small{display:inline-block;max-width:100%;line-height:1.5}
-#grid{grid-auto-rows:minmax(29px,auto);align-items:stretch;gap:2px}
-.cell{min-height:29px;min-width:0;outline-offset:-1px}
-.cell input{position:absolute;inset:10px 0 0;width:100%;height:calc(100% - 10px);min-width:0;padding:0;line-height:1;font-size:clamp(16px,4.2vw,20px)}
-.num,.mark{top:1px;font-size:8px;line-height:9px}
-.num{left:2px}.mark{right:2px}
-.help-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,112px),1fr));gap:7px}
-.help-actions button{width:100%;min-width:0;white-space:normal;line-height:1.3}
-#check{grid-column:1/-1}
-.clues button{width:100%;white-space:normal}
-#letters,#dialog-letters{grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;width:100%}
-.letter,#dialog-letters span{min-width:0;padding:6px 0;font-size:15px;line-height:1.4}
-#word,#dialog-word,#unlock,.dialog-unlock,.dialog-close{max-width:100%;min-width:0;white-space:normal;line-height:1.35}
-#solution-dialog{box-sizing:border-box;position:fixed;inset:0;margin:auto;width:min(calc(100% - 20px),460px);max-width:calc(100% - 20px);max-height:calc(100vh - 24px);max-height:min(calc(100dvh - 24px),var(--visible-dialog-height,100dvh));overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain}
-.dialog-inner{padding:20px 14px}
-.dialog-inner h2{line-height:1.2;overflow-wrap:normal}
-#solution-form{grid-template-columns:minmax(0,1fr)}
-#dialog-feedback:empty{display:none}
-.dialog-close{margin-top:8px}
-#bonus{max-width:640px;scroll-margin-top:12px}
-.story,.nati-frame,.nati-prompt{overflow-wrap:anywhere}
-.story{display:flow-root;line-height:1.65;padding-bottom:18px}
-.story p{margin:0 0 1em}
-.story h3{line-height:1.25}
-.story .signed{display:block;position:static;margin:18px 0 0;padding-top:4px;text-align:right;line-height:1.5}
-.nati-prompt{clear:both;margin-top:22px;padding-top:15px}
-.nati-prompt p{margin:0 0 16px}
-.nati-prompt p:last-child{margin-bottom:0}
-@media(max-width:600px){
- body{padding:8px 5px}
- main{padding:16px 8px}
- #grid{gap:1px}
- #active-clue{padding:10px;overflow-wrap:anywhere}
- .cell input{font-size:16px}
- .num,.mark{font-size:7px}
- #bonus{padding:16px 10px}
- .story{padding:14px 12px 18px;font-size:16px}
- .story h3{font-size:21px}
- .nati-frame,.nati-prompt{padding-inline:3px}
- #dialog-letters,#solution-panel #letters{gap:3px}
- .dialog-inner{padding:18px 12px}
- #dialog-heading{font-size:23px}
-}
-@media(max-width:350px){
- main{padding-inline:6px}
- .num,.mark{left:1px}.mark{left:auto;right:1px}
- #dialog-letters,#solution-panel #letters{gap:2px}
- .dialog-inner{padding-inline:9px}
- #dialog-letters span,#solution-panel .letter{font-size:14px}
- .story{padding-inline:9px}
-}
-@media(max-height:500px){
- #solution-dialog{max-height:min(calc(100dvh - 12px),var(--visible-dialog-height,100dvh))}
- .dialog-inner{padding-block:12px}
-}
-
 </style><title>Nati's 2026 in a Nutshell</title><main><small>✧ ADVENT CHALLENGE ✧</small><h1>Nati's 2026 in a Nutshell</h1><p><i>How well have you been following the plot?</i></p><p>Löse das Kreuzworträtsel. Die goldenen Kästchen ergeben in nummerierter Reihenfolge das Lösungswort.</p><div id="active-clue" aria-live="polite">Tippe auf eine Frage oder ein Kästchen, um es auszuwählen.</div><div id="grid" style="grid-template-columns:repeat(10,minmax(0,1fr));max-width:390px"><div></div><div class="cell"><input id="c1,0" maxlength="1" autocomplete="off" aria-label="Feld 1,0"><span class="num">1</span></div><div class="cell"><input id="c2,0" maxlength="1" autocomplete="off" aria-label="Feld 2,0"></div><div class="cell"><input id="c3,0" maxlength="1" autocomplete="off" aria-label="Feld 3,0"></div><div class="cell gold"><input id="c4,0" maxlength="1" autocomplete="off" aria-label="Feld 4,0"><span class="mark">4</span></div><div class="cell"><input id="c5,0" maxlength="1" autocomplete="off" aria-label="Feld 5,0"></div><div class="cell"><input id="c6,0" maxlength="1" autocomplete="off" aria-label="Feld 6,0"><span class="num">2</span></div><div></div><div></div><div></div><div></div><div class="cell"><input id="c1,1" maxlength="1" autocomplete="off" aria-label="Feld 1,1"></div><div></div><div></div><div></div><div></div><div class="cell"><input id="c6,1" maxlength="1" autocomplete="off" aria-label="Feld 6,1"></div><div></div><div></div><div></div><div></div><div class="cell"><input id="c1,2" maxlength="1" autocomplete="off" aria-label="Feld 1,2"></div><div></div><div></div><div class="cell"><input id="c4,2" maxlength="1" autocomplete="off" aria-label="Feld 4,2"><span class="num">3</span></div><div class="cell"><input id="c5,2" maxlength="1" autocomplete="off" aria-label="Feld 5,2"></div><div class="cell gold"><input id="c6,2" maxlength="1" autocomplete="off" aria-label="Feld 6,2"><span class="mark">2</span></div><div class="cell gold"><input id="c7,2" maxlength="1" autocomplete="off" aria-label="Feld 7,2"><span class="mark">1</span></div><div></div><div></div><div></div><div class="cell gold"><input id="c1,3" maxlength="1" autocomplete="off" aria-label="Feld 1,3"><span class="mark">7</span></div><div></div><div></div><div></div><div></div><div class="cell"><input id="c6,3" maxlength="1" autocomplete="off" aria-label="Feld 6,3"></div><div></div><div></div><div></div><div></div><div class="cell"><input id="c1,4" maxlength="1" autocomplete="off" aria-label="Feld 1,4"></div><div></div><div></div><div></div><div></div><div class="cell"><input id="c6,4" maxlength="1" autocomplete="off" aria-label="Feld 6,4"></div><div></div><div></div><div></div><div></div><div class="cell"><input id="c1,5" maxlength="1" autocomplete="off" aria-label="Feld 1,5"><span class="num">4</span></div><div class="cell"><input id="c2,5" maxlength="1" autocomplete="off" aria-label="Feld 2,5"></div><div class="cell"><input id="c3,5" maxlength="1" autocomplete="off" aria-label="Feld 3,5"><span class="num">5</span></div><div class="cell"><input id="c4,5" maxlength="1" autocomplete="off" aria-label="Feld 4,5"></div><div class="cell"><input id="c5,5" maxlength="1" autocomplete="off" aria-label="Feld 5,5"></div><div class="cell"><input id="c6,5" maxlength="1" autocomplete="off" aria-label="Feld 6,5"></div><div class="cell gold"><input id="c7,5" maxlength="1" autocomplete="off" aria-label="Feld 7,5"><span class="mark">5</span></div><div class="cell"><input id="c8,5" maxlength="1" autocomplete="off" aria-label="Feld 8,5"><span class="num">6</span></div><div></div><div></div><div class="cell"><input id="c1,6" maxlength="1" autocomplete="off" aria-label="Feld 1,6"></div><div></div><div class="cell"><input id="c3,6" maxlength="1" autocomplete="off" aria-label="Feld 3,6"></div><div></div><div></div><div class="cell"><input id="c6,6" maxlength="1" autocomplete="off" aria-label="Feld 6,6"></div><div></div><div class="cell"><input id="c8,6" maxlength="1" autocomplete="off" aria-label="Feld 8,6"></div><div></div><div></div><div class="cell"><input id="c1,7" maxlength="1" autocomplete="off" aria-label="Feld 1,7"></div><div></div><div class="cell gold"><input id="c3,7" maxlength="1" autocomplete="off" aria-label="Feld 3,7"><span class="mark">6</span></div><div></div><div></div><div></div><div></div><div class="cell gold"><input id="c8,7" maxlength="1" autocomplete="off" aria-label="Feld 8,7"><span class="mark">8</span></div><div></div><div></div><div></div><div></div><div class="cell"><input id="c3,8" maxlength="1" autocomplete="off" aria-label="Feld 3,8"></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div class="cell"><input id="c3,9" maxlength="1" autocomplete="off" aria-label="Feld 3,9"></div><div></div><div></div><div></div><div></div><div></div><div></div><div class="cell gold"><input id="c0,10" maxlength="1" autocomplete="off" aria-label="Feld 0,10"><span class="num">7</span><span class="mark">3</span></div><div class="cell"><input id="c1,10" maxlength="1" autocomplete="off" aria-label="Feld 1,10"></div><div class="cell"><input id="c2,10" maxlength="1" autocomplete="off" aria-label="Feld 2,10"></div><div class="cell"><input id="c3,10" maxlength="1" autocomplete="off" aria-label="Feld 3,10"></div><div class="cell"><input id="c4,10" maxlength="1" autocomplete="off" aria-label="Feld 4,10"></div><div class="cell"><input id="c5,10" maxlength="1" autocomplete="off" aria-label="Feld 5,10"></div><div class="cell"><input id="c6,10" maxlength="1" autocomplete="off" aria-label="Feld 6,10"><span class="num">8</span></div><div class="cell"><input id="c7,10" maxlength="1" autocomplete="off" aria-label="Feld 7,10"></div><div class="cell"><input id="c8,10" maxlength="1" autocomplete="off" aria-label="Feld 8,10"></div><div class="cell"><input id="c9,10" maxlength="1" autocomplete="off" aria-label="Feld 9,10"></div><div></div><div></div><div></div><div class="cell"><input id="c3,11" maxlength="1" autocomplete="off" aria-label="Feld 3,11"></div><div></div><div></div><div class="cell"><input id="c6,11" maxlength="1" autocomplete="off" aria-label="Feld 6,11"></div><div></div><div></div><div></div></div><div class="help-panel"><div class="help-actions"><button type="button" id="check">✓ Buchstaben prüfen</button></div>
 <details id="optional-help"><summary>Ich stecke fest …</summary>
 <p class="help-intro">Versuch es zuerst selbst. Wenn du nicht weiterkommst, helfen dir diese beiden Optionen. ♡</p>
@@ -176,7 +112,7 @@ small{display:inline-block;max-width:100%;line-height:1.5}
 <p>Ich bin gespannt auf ein bisschen Lore von dir. Let us know! ♡</p>
 </div></section><dialog id="solution-dialog" aria-labelledby="dialog-heading">
  <div class="dialog-inner">
- <h2 id="dialog-heading" tabindex="-1" autofocus>Dein Lösungswort ♡</h2>
+ <h2 id="dialog-heading">Dein Lösungswort ♡</h2>
  <p>Alle Kästchen sind ausgefüllt! Lies deine goldenen Buchstaben von 1 bis 8 und gib das Wort ein.</p>
  <div id="dialog-letters" aria-label="Deine gesammelten Buchstaben"></div>
  <form id="solution-form">
@@ -236,15 +172,6 @@ const orderedMarks=Object.entries(D.marks).sort((a,b)=>a[1]-b[1]);
 const solution=orderedMarks.map(([k])=>D.cells[k]).join('').toLowerCase();
 const solutionDialog=document.getElementById('solution-dialog'), dialogWord=document.getElementById('dialog-word'), dialogFeedback=document.getElementById('dialog-feedback');
 let promptedFilled=false,promptedCorrect=false;
-function resizeDialog(){
- if(window.visualViewport){
-  solutionDialog.style.setProperty('--visible-dialog-height',Math.max(100,window.visualViewport.height-16)+'px');
- }
-}
-if(window.visualViewport){
- window.visualViewport.addEventListener('resize',resizeDialog);
- resizeDialog();
-}
 function maybePrompt(){
  if(!bonus.hidden)return;
  const keys=Object.keys(D.cells);
@@ -258,9 +185,8 @@ function maybePrompt(){
   const tile=document.createElement('span');tile.append(n,document.createElement('br'),get(k).value||'_');letters.append(tile);
  }
  dialogWord.value='';dialogFeedback.textContent='';
- resizeDialog();
  if(typeof solutionDialog.showModal==='function')solutionDialog.showModal();else solutionDialog.setAttribute('open','');
- document.getElementById('dialog-heading').focus({preventScroll:true});
+ dialogWord.focus({preventScroll:true});
 }
 function closeSolutionDialog(){
  if(solutionDialog.open){if(typeof solutionDialog.close==='function')solutionDialog.close();else solutionDialog.removeAttribute('open');}
